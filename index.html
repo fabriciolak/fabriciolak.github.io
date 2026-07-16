@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fabrício passos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html, body {
+        min-height: 100%;
+        background-color: #0a0a0a;
+        color: #e8e8e8;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        padding-top: 512px;
+        padding-left: 64px;
+        padding-right: 64px;
+        padding-bottom: 128px;
+        max-width: 900px;
+      }
+
+      /* ── Hero ──────────────────────────────────────── */
+      .hero h1 {
+        font-size: 1rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: #ffffff;
+        margin-bottom: 4px;
+      }
+
+      .hero .tagline {
+        font-weight: 600;
+        color: #ffffff;
+        margin-bottom: 2px;
+      }
+
+      .hero .sub {
+        font-weight: 400;
+        color: #666;
+      }
+
+      /* ── Projects ──────────────────────────────────── */
+      .projects {
+        margin-top: 80px;
+      }
+
+      .projects-label {
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #444;
+        margin-bottom: 24px;
+      }
+
+      .project-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        list-style: none;
+      }
+
+      .project-item {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: baseline;
+        gap: 24px;
+        padding: 14px 0;
+        border-top: 1px solid #1c1c1c;
+        text-decoration: none;
+        color: inherit;
+        transition: color 0.15s ease;
+      }
+
+      .project-item:last-child {
+        border-bottom: 1px solid #1c1c1c;
+      }
+
+      .project-item:hover .project-name {
+        color: #ffffff;
+      }
+
+      .project-item:hover .project-desc {
+        color: #999;
+      }
+
+      .project-info {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .project-name {
+        font-size: 13px;
+        font-weight: 500;
+        color: #aaa;
+        transition: color 0.15s ease;
+      }
+
+      .project-desc {
+        font-size: 12px;
+        color: #444;
+        transition: color 0.15s ease;
+      }
+
+      .project-meta {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .project-lang {
+        font-size: 11px;
+        color: #333;
+      }
+
+      .project-stars {
+        font-size: 11px;
+        color: #333;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .star-icon {
+        opacity: 0.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <h1>fabrício passos</h1>
+        <p class="tagline">software design and code.</p>
+        <p class="sub">into design and dev</p>
+      </section>
+
+      <!-- Projects -->
+      <section class="projects">
+        <p class="projects-label">projects</p>
+        <ul class="project-list">
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/ps-scraper"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">ps-scraper</span>
+                <span class="project-desc">web scraper for PlayStation Store offers, free games and PS Plus packages</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">JavaScript</span>
+                <span class="project-stars"><span class="star-icon">★</span> 8</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/steam-api"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">steam-api</span>
+                <span class="project-desc">Steam API wrapper built with the steamapi library</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">JavaScript</span>
+                <span class="project-stars"><span class="star-icon">★</span> 8</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/qurios"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">qurios</span>
+                <span class="project-desc">question game — discover your friends' secrets across multiple categories</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">TypeScript</span>
+                <span class="project-stars"><span class="star-icon">★</span> 4</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/design-system"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">design-system</span>
+                <span class="project-desc">component library and design tokens with Figma and React</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">TypeScript</span>
+                <span class="project-stars"><span class="star-icon">★</span> 3</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/obsu"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">obsu</span>
+                <span class="project-desc">dumb testing framework</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">JavaScript</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a
+              class="project-item"
+              href="https://github.com/fabriciolak/sistema-desacoplado-de-pedidos"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-info">
+                <span class="project-name">sistema-desacoplado-de-pedidos</span>
+                <span class="project-desc">decoupled order management system following SOLID principles with unit tests</span>
+              </div>
+              <div class="project-meta">
+                <span class="project-lang">TypeScript</span>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+      </section>
+    </div>
+  </body>
+</html>
